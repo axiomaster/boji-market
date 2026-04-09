@@ -1,0 +1,28 @@
+{
+  "providers": [
+    { "id": "openai", "name": "OpenAI" },
+    { "id": "anthropic", "name": "Anthropic" },
+    { "id": "openai-codex", "name": "OpenAI Code" },
+    { "id": "opencode", "name": "OpenCode Zen" },
+    { "id": "google", "name": "Google Gemini" },
+    { "id": "zai", "name": "Z.AI (GLM)" },
+    { "id": "vercel-ai-gateway", "name": "Vercel AI Gateway" },
+    { "id": "kilocode", "name": "Kilo Gateway" },
+    { "id": "openrouter", "name": "OpenRouter" },
+    { "id": "xai", "name": "xAI" },
+    { "id": "mistral", "name": "Mistral" },
+    { "id": "groq", "name": "Groq" },
+    { "id": "cerebras", "name": "Cerebras" },
+    { "id": "github-copilot", "name": "GitHub Copilot" },
+    { "id": "huggingface", "name": "Hugging Face Inference" },
+    { "id": "moonshot", "name": "Moonshot AI" },
+    { "id": "kimi-coding", "name": "Kimi Coding" },
+    { "id": "qwen-portal", "name": "Qwen OAuth" },
+    { "id": "volcengine", "name": "Volcano Engine (Doubao)" },
+    { "id": "byteplus", "name": "BytePlus (International)" },
+    { "id": "synthetic", "name": "Synthetic" },
+    { "id": "minimax", "name": "MiniMax" },
+    { "id": "ollama", "name": "Ollama" },
+    { "id": "vllm", "name": "vLLM" }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "themes": [
+    {
+      "id": "cat",
+      "name": "Cat Theme",
+      "description": "Lottie Cat Theme",
+      "downloadUrl": "https://github.com/lism/boji-market/releases/download/v1.0/cat-theme.zip"
+    }
+  ]
+}
